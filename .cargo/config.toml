@@ -1,0 +1,2 @@
+[alias]
+test-run = "test --lib -- --nocapture --test-threads=1"
